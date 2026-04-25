@@ -28,7 +28,7 @@ find_package(OpenCV REQUIRED)
 
 # ======================== include directories ========================
 include_directories(
-  include/${PROJECT_NAME}
+  include
   ${OpenCV_INCLUDE_DIRS}
   ${CURL_INCLUDE_DIRS}
 )

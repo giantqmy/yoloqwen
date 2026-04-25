@@ -1,4 +1,4 @@
-#include "yolov11_tensorRT_ros2/yolov11_tensorrt_node.hpp"
+#include "yolov11_tensorrt_node.hpp"
 #include <opencv2/opencv.hpp>
 #include <chrono>
 #include <functional>

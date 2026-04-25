@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/lab622/qmy/action/build/yolov11_tensorRT_ros2/yolov11_tensorrt_node" "TARGETS" "yolov11_tensorrt_node" "DESTINATION" "lib/yolov11_tensorRT_ros2")

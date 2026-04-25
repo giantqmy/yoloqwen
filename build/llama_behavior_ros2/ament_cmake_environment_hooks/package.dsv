@@ -1,0 +1,4 @@
+source;share/llama_behavior_ros2/local_setup.bash
+source;share/llama_behavior_ros2/local_setup.dsv
+source;share/llama_behavior_ros2/local_setup.sh
+source;share/llama_behavior_ros2/local_setup.zsh

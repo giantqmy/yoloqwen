@@ -1,0 +1,2 @@
+[ 12%] [34m[1mBuilding NVCC (Device) object CMakeFiles/kernels_lib.dir/src/kernels/kernels_lib_generated_image_preprocess.cu.o[0m
+[ 25%] [34m[1mBuilding NVCC (Device) object CMakeFiles/kernels_lib.dir/src/kernels/kernels_lib_generated_get_nms_before_boxes.cu.o[0m

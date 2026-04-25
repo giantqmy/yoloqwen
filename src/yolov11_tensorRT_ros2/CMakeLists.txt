@@ -41,8 +41,8 @@ message(STATUS "Find OpenCV libraries: ${OpenCV_LIBRARIES}")
 
 # ======================== CUDA settings ========================
 option(CUDA_USE_STATIC_CUDA_RUNTIME OFF)
-set(CUDA_GEN_CODE "-gencode=arch=compute_89,code=sm_89")
-set(CUDA_NVCC_FLAGS "${CUDA_NVCC_FLAGS} --default-stream-per-thread --threads 0 -O0 -Xcompiler -fPIC -g -w ${CUDA_GEN_CODE}")
+set(CUDA_GEN_CODE "-gencode=arch=compute_87,code=sm_87")
+set(CUDA_NVCC_FLAGS "${CUDA_NVCC_FLAGS} -O0 -Xcompiler -fPIC -g -w ${CUDA_GEN_CODE}")
 enable_language(CUDA)
 SET(CMAKE_PREFIX_PATH "/usr/local/cuda")
 

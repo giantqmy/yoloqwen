@@ -1,0 +1,2 @@
+/usr/bin/ar qc libinference_lib.a CMakeFiles/inference_lib.dir/src/CNN.cpp.o CMakeFiles/inference_lib.dir/src/postprocess_cuda.cpp.o
+/usr/bin/ranlib libinference_lib.a

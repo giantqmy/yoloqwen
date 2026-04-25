@@ -1,0 +1,26 @@
+WARNING: Package name "yolov11_tensorRT_ros2" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.
+[33mCMake Warning (dev) in CMakeLists.txt:
+  Policy CMP0104 is not set: CMAKE_CUDA_ARCHITECTURES now detected for NVCC,
+  empty CUDA_ARCHITECTURES not allowed.  Run "cmake --help-policy CMP0104"
+  for policy details.  Use the cmake_policy command to set the policy and
+  suppress this warning.
+
+  CUDA_ARCHITECTURES is empty for target "kernels_lib".
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+[33mCMake Warning (dev) in CMakeLists.txt:
+  Policy CMP0104 is not set: CMAKE_CUDA_ARCHITECTURES now detected for NVCC,
+  empty CUDA_ARCHITECTURES not allowed.  Run "cmake --help-policy CMP0104"
+  for policy details.  Use the cmake_policy command to set the policy and
+  suppress this warning.
+
+  CUDA_ARCHITECTURES is empty for target "kernels_lib".
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/9/../../../aarch64-linux-gnu/Scrt1.o: in function `_start':
+(.text+0x18): undefined reference to `main'
+/usr/bin/ld: (.text+0x1c): undefined reference to `main'
+collect2: error: ld returned 1 exit status
+make[2]: *** [CMakeFiles/yolov11_tensorrt_node.dir/build.make:207: yolov11_tensorrt_node] Error 1
+make[1]: *** [CMakeFiles/Makefile2:194: CMakeFiles/yolov11_tensorrt_node.dir/all] Error 2
+make: *** [Makefile:146: all] Error 2

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libkernels_lib.a CMakeFiles/kernels_lib.dir/src/kernels/kernels_lib_generated_image_preprocess.cu.o CMakeFiles/kernels_lib.dir/src/kernels/kernels_lib_generated_get_nms_before_boxes.cu.o
+/usr/bin/ranlib libkernels_lib.a
