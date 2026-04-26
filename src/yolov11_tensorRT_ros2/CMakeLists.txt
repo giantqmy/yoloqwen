@@ -21,18 +21,20 @@ message(STATUS "Find CUDA include at ${CUDA_INCLUDE_DIRS}")
 message(STATUS "Find CUDA libraries: ${CUDA_LIBRARIES}")
 
 # TensorRT
-set(TENSORRT_ROOT /usr/local/TensorRT CACHE PATH "TensorRT root directory")
+
+set(TENSORRT_ROOT /usr CACHE PATH "TensorRT root directory")
 find_path(TENSORRT_INCLUDE_DIR NvInfer.h
-        HINTS ${TENSORRT_ROOT} PATH_SUFFIXES include/)
+    HINTS ${TENSORRT_ROOT} PATH_SUFFIXES include/ include/aarch64-linux-gnu/)
 message(STATUS "Found TensorRT headers at ${TENSORRT_INCLUDE_DIR}")
 find_library(TENSORRT_LIBRARY_INFER nvinfer
-        HINTS ${TENSORRT_ROOT} ${CUDA_TOOLKIT_ROOT_DIR}
-        PATH_SUFFIXES lib lib64 lib/x64)
+    HINTS ${TENSORRT_ROOT} ${CUDA_TOOLKIT_ROOT_DIR}
+    PATH_SUFFIXES lib lib64 lib/x64 lib/aarch64-linux-gnu/)
 find_library(TENSORRT_LIBRARY_ONNXPARSER nvonnxparser
-        HINTS ${TENSORRT_ROOT} ${CUDA_TOOLKIT_ROOT_DIR}
-        PATH_SUFFIXES lib lib64 lib/x64)
+    HINTS ${TENSORRT_ROOT} ${CUDA_TOOLKIT_ROOT_DIR}
+    PATH_SUFFIXES lib lib64 lib/x64 lib/aarch64-linux-gnu/)
 set(TENSORRT_LIBRARY ${TENSORRT_LIBRARY_INFER} ${TENSORRT_LIBRARY_ONNXPARSER})
 message(STATUS "Find TensorRT libs: ${TENSORRT_LIBRARY}")
+
 
 # OpenCV
 find_package(OpenCV REQUIRED)
@@ -44,7 +46,7 @@ option(CUDA_USE_STATIC_CUDA_RUNTIME OFF)
 set(CUDA_GEN_CODE "-gencode=arch=compute_87,code=sm_87")
 set(CUDA_NVCC_FLAGS "${CUDA_NVCC_FLAGS} -O0 -Xcompiler -fPIC -g -w ${CUDA_GEN_CODE}")
 enable_language(CUDA)
-SET(CMAKE_PREFIX_PATH "/usr/local/cuda")
+SET(CMAKE_PREFIX_PATH "/usr/local/cuda-11.4")
 
 # ======================== include directories ========================
 include_directories(

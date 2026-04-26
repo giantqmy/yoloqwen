@@ -1,6 +1,7 @@
 /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/lib/yolov11_tensorRT_ros2/yolov11_tensorrt_node
 /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/config/yolov11_params.yaml
 /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/launch/yolov11_tensorrt_launch.py
+/home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/models/yolo26n.onnx
 /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/models/yolov11n.onnx
 /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/models/yolov11n.trt
 /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/ament_index/resource_index/package_run_dependencies/yolov11_tensorRT_ros2

@@ -1,4 +1,0 @@
-[ 37%] Built target kernels_lib
-[ 75%] Built target inference_lib
-[ 87%] [32mBuilding CXX object CMakeFiles/yolov11_tensorrt_node.dir/src/main.cpp.o[0m
-[100%] [32m[1mLinking CXX executable yolov11_tensorrt_node[0m

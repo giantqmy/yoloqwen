@@ -69,8 +69,9 @@ Yolov11TensorRTNode::Yolov11TensorRTNode(const rclcpp::NodeOptions &options)
     RCLCPP_INFO(get_logger(), "YOLOv11 TensorRT detector initialized.");
 
     // ======================== create subscribers and publishers ========================
+    auto qos = rclcpp::QoS(10).best_effort();
     image_sub_ = create_subscription<sensor_msgs::msg::Image>(
-        image_topic, 10,
+        image_topic, qos,
         std::bind(&Yolov11TensorRTNode::imageCallback, this, std::placeholders::_1));
 
     detection_pub_ = create_publisher<vision_msgs::msg::Detection2DArray>(detection_topic, 10);
@@ -124,7 +125,7 @@ void Yolov11TensorRTNode::imageCallback(const sensor_msgs::msg::Image::ConstShar
     auto t_build_msg = std::chrono::high_resolution_clock::now();
 
     // [阶段4] 绘制检测框并发布可视化图像
-    if (publish_result_image_ && num_objects > 0) {
+    if (publish_result_image_ ) {
         cv::Mat result_image = drawDetections(image, detector_->DetectiontRects_, img_width, img_height);
         auto result_msg = cv_bridge::CvImage(msg->header, "bgr8", result_image).toImageMsg();
         result_image_pub_.publish(result_msg);

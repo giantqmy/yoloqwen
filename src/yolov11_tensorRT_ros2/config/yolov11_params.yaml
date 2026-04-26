@@ -11,12 +11,12 @@ yolov11_tensorrt_node:
     batch_size: 1
 
     # Detection thresholds
-    object_thresh: 0.5
+    object_thresh: 0.05
     nms_thresh: 0.45
     class_num: 80
 
     # Topics
-    image_topic: "/camera/image_raw"
+    image_topic: "/camera5/image"
     detection_topic: "/yolov11/detections"
     result_image_topic: "/yolov11/result_image"
 

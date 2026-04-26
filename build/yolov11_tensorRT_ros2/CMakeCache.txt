@@ -441,7 +441,7 @@ TENSORRT_LIBRARY_INFER:FILEPATH=/usr/lib/aarch64-linux-gnu/libnvinfer.so
 TENSORRT_LIBRARY_ONNXPARSER:FILEPATH=/usr/lib/aarch64-linux-gnu/libnvonnxparser.so
 
 //TensorRT root directory
-TENSORRT_ROOT:PATH=/usr/local/TensorRT
+TENSORRT_ROOT:PATH=/usr
 
 //Path to a file.
 TINYXML2_INCLUDE_DIR:PATH=/usr/include
