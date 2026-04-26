@@ -107,8 +107,15 @@ void CNN::ModelInit()
     cudaMalloc(&GpuOutputCount_, sizeof(int));
     cudaMalloc(&GpuOutputRects_, sizeof(DetectRect) * NmsBeforeMaxNum_);
 
-    cudaMalloc(&GpuSrcImage_, 810 * 1080 * 3 * sizeof(unsigned char));
+    // cudaMalloc(&GpuSrcImage_, 810 * 1080 * 3 * sizeof(unsigned char));
+    // int img_size = SrcImage.cols * SrcImage.rows * 3 * sizeof(unsigned char);
 
+    // // 每次分配实际大小（首次或尺寸变化时）
+    // if (GpuSrcImage_ != nullptr) {
+    //     cudaFree(GpuSrcImage_);
+    // }
+    // cudaMalloc(&GpuSrcImage_, img_size);
+    GpuSrcImage_ = nullptr;
     CpuOutputCount_ = (int *)malloc(sizeof(int));
     CpuOutputRects_ = (DetectRect *)malloc(sizeof(DetectRect) * NmsBeforeMaxNum_);
 }
@@ -140,6 +147,13 @@ void CNN::Inference(cv::Mat &SrcImage)
 
 void CNN::PrepareImage(cv::Mat &SrcImage, void *InputBuffer, cudaStream_t Stream)
 {
-    cudaError_t err = cudaMemcpy(GpuSrcImage_, (void *)SrcImage.data, SrcImage.cols * SrcImage.rows * 3 * sizeof(char), cudaMemcpyHostToDevice);
+    // cudaError_t err = cudaMemcpy(GpuSrcImage_, (void *)SrcImage.data, SrcImage.cols * SrcImage.rows * 3 * sizeof(char), cudaMemcpyHostToDevice);
+    // NearestNeighborResizeNormCHW((float *)InputBuffer, InputImageWidth_, InputImageHeight_, GpuSrcImage_, SrcImage.cols, SrcImage.rows, 0.0039215, Stream);
+    int img_size = SrcImage.cols * SrcImage.rows * 3 * sizeof(unsigned char);
+    if (GpuSrcImage_ != nullptr) {
+        cudaFree(GpuSrcImage_);
+    }
+    cudaMalloc(&GpuSrcImage_, img_size);
+    cudaMemcpy(GpuSrcImage_, (void *)SrcImage.data, img_size, cudaMemcpyHostToDevice);
     NearestNeighborResizeNormCHW((float *)InputBuffer, InputImageWidth_, InputImageHeight_, GpuSrcImage_, SrcImage.cols, SrcImage.rows, 0.0039215, Stream);
 }
