@@ -27,7 +27,7 @@ llama_behavior_node:
 
     # Topics (must match YOLO node config)
     detection_topic: "/yolov11/detections"
-    image_topic: "/camera/image_raw"
+    image_topic: "/camera5/image"
     behavior_topic: "/llama/behavior"
 
     # Minimum crop size in pixels (skip tiny detections)

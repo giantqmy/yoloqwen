@@ -211,7 +211,9 @@ LlamaBehaviorNode::LlamaBehaviorNode(const rclcpp::NodeOptions &options)
 
     // Create synchronized subscribers (ApproximateTime sync)
     det_sub_.subscribe(this, detection_topic);
-    img_sub_.subscribe(this, image_topic);
+    // img_sub_.subscribe(this, image_topic);
+    rclcpp::QoS image_qos(rclcpp::QoS(10).best_effort());
+    img_sub_.subscribe(this, image_topic, image_qos.get_rmw_qos_profile());
 
     sync_ = std::make_shared<message_filters::Synchronizer<DetectionSync>>(
         DetectionSync(queue_size_), det_sub_, img_sub_);
