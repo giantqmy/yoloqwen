@@ -260,6 +260,30 @@ src/CNN.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/inference_lib.dir/build.make CMakeFiles/inference_lib.dir/src/CNN.cpp.s
 .PHONY : src/CNN.cpp.s
 
+src/main.o: src/main.cpp.o
+.PHONY : src/main.o
+
+# target to build an object file
+src/main.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/yolov11_tensorrt_node.dir/build.make CMakeFiles/yolov11_tensorrt_node.dir/src/main.cpp.o
+.PHONY : src/main.cpp.o
+
+src/main.i: src/main.cpp.i
+.PHONY : src/main.i
+
+# target to preprocess a source file
+src/main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/yolov11_tensorrt_node.dir/build.make CMakeFiles/yolov11_tensorrt_node.dir/src/main.cpp.i
+.PHONY : src/main.cpp.i
+
+src/main.s: src/main.cpp.s
+.PHONY : src/main.s
+
+# target to generate assembly for a file
+src/main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/yolov11_tensorrt_node.dir/build.make CMakeFiles/yolov11_tensorrt_node.dir/src/main.cpp.s
+.PHONY : src/main.cpp.s
+
 src/postprocess_cuda.o: src/postprocess_cuda.cpp.o
 .PHONY : src/postprocess_cuda.o
 
@@ -329,6 +353,9 @@ help:
 	@echo "... src/CNN.o"
 	@echo "... src/CNN.i"
 	@echo "... src/CNN.s"
+	@echo "... src/main.o"
+	@echo "... src/main.i"
+	@echo "... src/main.s"
 	@echo "... src/postprocess_cuda.o"
 	@echo "... src/postprocess_cuda.i"
 	@echo "... src/postprocess_cuda.s"

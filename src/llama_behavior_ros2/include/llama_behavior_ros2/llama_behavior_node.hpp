@@ -90,7 +90,8 @@ private:
     message_filters::Subscriber<vision_msgs::msg::Detection2DArray> det_sub_;
     message_filters::Subscriber<sensor_msgs::msg::Image> img_sub_;
     std::shared_ptr<message_filters::Synchronizer<DetectionSync>> sync_;
-    rclcpp::Publisher<std_msgs::msg::String> behavior_pub_;
+    // rclcpp::Publisher<std_msgs::msg::String> behavior_pub_;
+    rclcpp::Publisher<std_msgs::msg::String>::SharedPtr behavior_pub_;
     image_transport::Publisher result_image_pub_;
 
     // Async processing

@@ -1,0 +1,52 @@
+-- Found ament_cmake: 1.3.12 (/home/lab622/ros2_humble/install/ament_cmake/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 16.0.15 (/home/lab622/ros2_humble/install/rclcpp/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.7 (/home/lab622/ros2_humble/install/rosidl_generator_c/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.7 (/home/lab622/ros2_humble/install/rosidl_adapter/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/home/lab622/ros2_humble/install/rosidl_generator_cpp/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_introspection_c;rosidl_typesupport_fastrtps_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_introspection_cpp;rosidl_typesupport_fastrtps_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/home/lab622/ros2_humble/install/rmw_implementation_cmake/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.9 (/home/lab622/ros2_humble/install/rmw_fastrtps_cpp/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 4.9.0 (/home/lab622/ros2_humble/install/sensor_msgs/share/sensor_msgs/cmake)
+-- Found vision_msgs: 4.1.1 (/home/lab622/ros2_humble/install/vision_msgs/share/vision_msgs/cmake)
+-- Found cv_bridge: 3.2.1 (/home/lab622/ros2_humble/install/cv_bridge/share/cv_bridge/cmake)
+-- Found image_transport: 3.1.12 (/home/lab622/ros2_humble/install/image_transport/share/image_transport/cmake)
+-- Find CUDA include at /usr/local/cuda-11.4/include
+-- Find CUDA libraries: /usr/local/cuda-11.4/lib64/libcudart_static.a;Threads::Threads;dl;/usr/lib/aarch64-linux-gnu/librt.so
+-- Found TensorRT headers at /usr/include/aarch64-linux-gnu
+-- Find TensorRT libs: /usr/lib/aarch64-linux-gnu/libnvinfer.so;/usr/lib/aarch64-linux-gnu/libnvonnxparser.so
+-- Find OpenCV include at /usr/include/opencv4
+-- Find OpenCV libraries: opencv_calib3d;opencv_core;opencv_dnn;opencv_features2d;opencv_flann;opencv_gapi;opencv_highgui;opencv_imgcodecs;opencv_imgproc;opencv_ml;opencv_objdetect;opencv_photo;opencv_stitching;opencv_video;opencv_videoio;opencv_calib3d;opencv_core;opencv_dnn;opencv_features2d;opencv_flann;opencv_gapi;opencv_highgui;opencv_imgcodecs;opencv_imgproc;opencv_ml;opencv_objdetect;opencv_photo;opencv_stitching;opencv_video;opencv_videoio
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/lab622/qmy/action/build/yolov11_tensorRT_ros2
+[ 33%] Built target kernels_lib
+[35m[1mConsolidate compiler generated dependencies of target inference_lib[0m
+[ 66%] Built target inference_lib
+[35m[1mConsolidate compiler generated dependencies of target yolov11_tensorrt_node[0m
+[ 77%] [32m[1mLinking CXX executable yolov11_tensorrt_node[0m
+[100%] Built target yolov11_tensorrt_node
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/lib/yolov11_tensorRT_ros2/yolov11_tensorrt_node
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/config/yolov11_params.yaml
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/launch/yolov11_tensorrt_launch.py
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/models/yolov11n.onnx
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/models/yolov11n.trt
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/ament_index/resource_index/package_run_dependencies/yolov11_tensorRT_ros2
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/ament_index/resource_index/parent_prefix_path/yolov11_tensorRT_ros2
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/environment/ament_prefix_path.sh
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/environment/ament_prefix_path.dsv
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/environment/path.sh
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/environment/path.dsv
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/local_setup.bash
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/local_setup.sh
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/local_setup.zsh
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/local_setup.dsv
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/package.dsv
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/ament_index/resource_index/packages/yolov11_tensorRT_ros2
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/cmake/yolov11_tensorRT_ros2Config.cmake
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/cmake/yolov11_tensorRT_ros2Config-version.cmake
+-- Symlinking: /home/lab622/qmy/action/install/yolov11_tensorRT_ros2/share/yolov11_tensorRT_ros2/package.xml

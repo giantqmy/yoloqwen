@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/lab622/qmy/action/src/yolov11_tensorRT_ros2/src/main.cpp" "CMakeFiles/yolov11_tensorrt_node.dir/src/main.cpp.o" "gcc" "CMakeFiles/yolov11_tensorrt_node.dir/src/main.cpp.o.d"
   "/home/lab622/qmy/action/src/yolov11_tensorRT_ros2/src/yolov11_tensorrt_node.cpp" "CMakeFiles/yolov11_tensorrt_node.dir/src/yolov11_tensorrt_node.cpp.o" "gcc" "CMakeFiles/yolov11_tensorrt_node.dir/src/yolov11_tensorrt_node.cpp.o.d"
   )
 

@@ -1,0 +1,1 @@
+/home/lab622/qmy/action/build/yolov11_tensorRT_ros2/ament_cmake_environment_hooks/local_setup.bash

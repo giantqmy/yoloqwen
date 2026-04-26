@@ -1,0 +1,9 @@
+/home/lab622/qmy/action/build/action_bringup/CMakeFiles/uninstall.dir
+/home/lab622/qmy/action/build/action_bringup/CMakeFiles/action_bringup_uninstall.dir
+/home/lab622/qmy/action/build/action_bringup/CMakeFiles/test.dir
+/home/lab622/qmy/action/build/action_bringup/CMakeFiles/edit_cache.dir
+/home/lab622/qmy/action/build/action_bringup/CMakeFiles/rebuild_cache.dir
+/home/lab622/qmy/action/build/action_bringup/CMakeFiles/list_install_components.dir
+/home/lab622/qmy/action/build/action_bringup/CMakeFiles/install.dir
+/home/lab622/qmy/action/build/action_bringup/CMakeFiles/install/local.dir
+/home/lab622/qmy/action/build/action_bringup/CMakeFiles/install/strip.dir

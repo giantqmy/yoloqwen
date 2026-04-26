@@ -1,0 +1,36 @@
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/home/lab622/ros2_humble/install/ament_cmake/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.8.10") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/lab622/qmy/action/build/action_bringup
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/lab622/qmy/action/install/action_bringup/share/action_bringup/launch/action_launch.py
+-- Symlinking: /home/lab622/qmy/action/install/action_bringup/share/ament_index/resource_index/package_run_dependencies/action_bringup
+-- Symlinking: /home/lab622/qmy/action/install/action_bringup/share/ament_index/resource_index/parent_prefix_path/action_bringup
+-- Symlinking: /home/lab622/qmy/action/install/action_bringup/share/action_bringup/environment/ament_prefix_path.sh
+-- Symlinking: /home/lab622/qmy/action/install/action_bringup/share/action_bringup/environment/ament_prefix_path.dsv
+-- Symlinking: /home/lab622/qmy/action/install/action_bringup/share/action_bringup/environment/path.sh
+-- Symlinking: /home/lab622/qmy/action/install/action_bringup/share/action_bringup/environment/path.dsv
+-- Symlinking: /home/lab622/qmy/action/install/action_bringup/share/action_bringup/local_setup.bash
+-- Symlinking: /home/lab622/qmy/action/install/action_bringup/share/action_bringup/local_setup.sh
+-- Symlinking: /home/lab622/qmy/action/install/action_bringup/share/action_bringup/local_setup.zsh
+-- Symlinking: /home/lab622/qmy/action/install/action_bringup/share/action_bringup/local_setup.dsv
+-- Symlinking: /home/lab622/qmy/action/install/action_bringup/share/action_bringup/package.dsv
+-- Symlinking: /home/lab622/qmy/action/install/action_bringup/share/ament_index/resource_index/packages/action_bringup
+-- Symlinking: /home/lab622/qmy/action/install/action_bringup/share/action_bringup/cmake/action_bringupConfig.cmake
+-- Symlinking: /home/lab622/qmy/action/install/action_bringup/share/action_bringup/cmake/action_bringupConfig-version.cmake
+-- Symlinking: /home/lab622/qmy/action/install/action_bringup/share/action_bringup/package.xml

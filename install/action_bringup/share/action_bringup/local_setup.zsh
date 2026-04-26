@@ -1,0 +1,1 @@
+/home/lab622/qmy/action/build/action_bringup/ament_cmake_environment_hooks/local_setup.zsh

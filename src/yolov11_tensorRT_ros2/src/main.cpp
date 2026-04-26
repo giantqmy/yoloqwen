@@ -1,4 +1,4 @@
-#include "yolov11_tensorRT_ros2/yolov11_tensorrt_node.hpp"
+#include "yolov11_tensorrt_node.hpp"
 #include <rclcpp/rclcpp.hpp>
 
 int main(int argc, char *argv[])

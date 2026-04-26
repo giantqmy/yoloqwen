@@ -76,6 +76,7 @@ target_link_libraries(inference_lib
 # ======================== ROS2 node executable ========================
 add_executable(yolov11_tensorrt_node
   src/yolov11_tensorrt_node.cpp
+  src/main.cpp
 )
 ament_target_dependencies(yolov11_tensorrt_node
   rclcpp

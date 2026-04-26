@@ -1,0 +1,1 @@
+/home/lab622/qmy/action/build/llama_behavior_ros2/ament_cmake_environment_hooks/local_setup.sh

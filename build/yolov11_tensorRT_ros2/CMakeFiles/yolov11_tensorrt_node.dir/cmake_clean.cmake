@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/yolov11_tensorrt_node.dir/src/main.cpp.o"
+  "CMakeFiles/yolov11_tensorrt_node.dir/src/main.cpp.o.d"
   "CMakeFiles/yolov11_tensorrt_node.dir/src/yolov11_tensorrt_node.cpp.o"
   "CMakeFiles/yolov11_tensorrt_node.dir/src/yolov11_tensorrt_node.cpp.o.d"
   "yolov11_tensorrt_node"
